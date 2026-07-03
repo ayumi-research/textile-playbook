@@ -80,6 +80,7 @@ const LESSONS = [
           ["Waterproof jackets", "Standard embroidery", "Creates holes, needs waterproof backing patch"],
           ["Terry cloth towels", "DTF", "Ink spreads in fibers, blurry, low quality"],
         ],
+        footnote: "EU workwear: hi-vis, flame-resistant and other safety-certified garments (CE-marked, EN standards) have their own decoration constraints — embroidery can compromise reflective tape, some adhesives fail wash testing. Verify against the safety certification before quoting.",
       },
       {
         kind: "rule",
@@ -99,7 +100,7 @@ const LESSONS = [
         heading: "Real Example \u2014 The Cap Rush",
         blocks: [
           { label: "Client wants", body: "5,000 caps for a trade show in 10 days. You choose embroidery because \u201Cit's nicer.\u201D" },
-          { label: "Day 8", body: "Supplier needs 3 more weeks \u2014 large embroidery machines running 24/7 can only do \u2248500 caps/day, and they're booked solid." },
+          { label: "Day 8", body: "Supplier needs 3 more weeks \u2014 a 12-head embroidery machine running 24/7 does \u2248500 caps/day, and even shops with several machines are booked solid at this scale." },
           { label: "Result", body: "Air-freighting printed caps at 3\u00D7 cost, or showing up with nothing." },
           { label: "The rule", body: "Technique \u00D7 Timeline \u00D7 Budget = Feasibility. Change one, others shift." },
         ],
@@ -341,6 +342,7 @@ const LESSONS = [
           ["4\u20135 pts", "Manageable with explicit written agreements"],
           ["0\u20133 pts", "High risk"],
         ],
+        footnote: "A perfect score measures answers, not output \u2014 before committing volume to a new supplier, ask for two recent client references or run a small paid trial order. Corporate buyer with sustainability mandates? Also ask for REACH / OEKO-TEX documentation.",
       },
     ],
   },
@@ -470,7 +472,7 @@ const LESSONS = [
             items: [
               ["Small (50\u2013100)", "5\u20137 days standard, 3 days rush"],
               ["Large (500+)", "2\u20133 weeks standard, 1 week rush if machines available"],
-              ["Hard limit", "A 12-head machine does \u2248500 caps/day. Booked is booked."],
+              ["Hard limit", "A 12-head machine does \u2248500 caps/day \u2014 multi-machine shops scale that up, but bigger clients book them first. Booked is booked."],
             ],
           },
           {

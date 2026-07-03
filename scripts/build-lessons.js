@@ -9,6 +9,7 @@
  *   website/lessons/1.html … 9.html   — one file per lesson, full text
  *   website/lessons/index.html        — lesson listing
  *   website/sitemap.xml               — sitemap (home, lessons, agents, reader)
+ *   website/llms-full.txt             — byte-for-byte mirror of playbook.md
  *
  * No build tooling / no dependencies — plain Node, output is served as-is.
  *
@@ -27,7 +28,7 @@ const LESSONS_DIR = path.join(SITE, 'lessons');
 const CONTENT_JSX = path.join(SITE, 'content.jsx');
 
 const ORIGIN = 'https://textileplaybook.com';
-const TODAY = '2026-05-29';        // sitemap <lastmod> / dateModified
+const TODAY = '2026-07-03';        // sitemap <lastmod> / dateModified
 const PUBLISHED = '2026-05-01';    // Article datePublished (book date: May 2026)
 
 // ── Load the data model out of content.jsx ───────────────────────────────────
@@ -209,6 +210,7 @@ function renderRubric(s) {
     html += `<div class="box cols3 scores">` + s.scores.map((sc, i) =>
       `<div class="score score-${i}"><div class="score-n">${esc(sc[0])}</div><div>${esc(sc[1])}</div></div>`).join('') + `</div>`;
   }
+  if (s.footnote) html += `<p class="foot">→ ${esc(s.footnote)}</p>`;
   return html + `</section>`;
 }
 
@@ -772,7 +774,12 @@ function main() {
   fs.writeFileSync(path.join(SITE, 'sitemap.xml'), sitemap(LESSONS));
   console.log('  ✓ sitemap.xml');
 
-  console.log(`\nDone — ${LESSONS.length} lessons + index + sitemap (${BOOK.title}).`);
+  // llms-full.txt is documented (llms.txt, agents.html) as the same content as
+  // playbook.md — mirror it here so edits to playbook.md can't silently drift.
+  fs.writeFileSync(path.join(SITE, 'llms-full.txt'), fs.readFileSync(path.join(SITE, 'playbook.md')));
+  console.log('  ✓ llms-full.txt (mirror of playbook.md)');
+
+  console.log(`\nDone — ${LESSONS.length} lessons + index + sitemap + llms-full (${BOOK.title}).`);
 }
 
 main();

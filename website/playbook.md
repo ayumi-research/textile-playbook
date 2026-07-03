@@ -13,7 +13,7 @@
 | 4 | The Three Questions That Expose Bad Suppliers | Vet suppliers before they become your problem |
 | 5 | When Cheap Becomes Expensive | Avoid the five cheap traps |
 | 6 | Timeline Management Without Panic | Handle rush jobs and seasonal delays |
-| 7 | The Prototype Investment | When €30 saves €2,000 |
+| 7 | The Prototype Investment | When a €50 sample saves €2,000 |
 | 8 | When Things Go Wrong | Fix problems without breaking relationships |
 | 9 | Pricing Benchmarks That Actually Exist | Real numbers for negotiation |
 
@@ -50,13 +50,13 @@ A technique mismatch costs €2,000 and a client relationship. The "cheap" DTF p
 | Textile | Technique | What Goes Wrong |
 |---------|-----------|-----------------|
 | **Light/sheer T-shirts** | Embroidery with small text | Destroys fabric, puckering, holes |
-
-> **EU workwear note:** Hi-vis, flame-resistant, and other safety-certified garments (CE-marked, EN standards) have specific decoration constraints — embroidery can compromise reflective tape, and some adhesives don't pass wash testing. Always verify technique compatibility with the garment's safety certification before quoting.
 | **Fluffy fleece/Sherpa jackets** | DTF/Screen print | Ink sits on surface, doesn't adhere, looks cheap |
 | **Two-sided items** (bags, reversible) | Embroidery | Backside is ugly, limits use |
 | **Underwear/base layers** | Embroidery | Backside scratches skin, uncomfortable |
 | **Waterproof jackets** | Embroidery (standard) | Creates holes, needs waterproof backing patch |
 | **Terry cloth towels** | DTF | Ink spreads in fibers, blurry, low quality |
+
+> **EU workwear note:** Hi-vis, flame-resistant, and other safety-certified garments (CE-marked, EN standards) have specific decoration constraints — embroidery can compromise reflective tape, and some adhesives don't pass wash testing. Always verify technique compatibility with the garment's safety certification before quoting.
 
 ---
 
@@ -78,7 +78,7 @@ A technique mismatch costs €2,000 and a client relationship. The "cheap" DTF p
 
 **Client wants:** 5,000 caps for a trade show in 10 days. You choose embroidery because "it's nicer."
 
-**Day 8:** Supplier needs 3 more weeks — large embroidery machines running 24/7 can only do ~500 caps/day, and they're booked solid.
+**Day 8:** Supplier needs 3 more weeks — a 12-head embroidery machine running 24/7 does ~500 caps/day, and even shops with several machines are booked solid at this scale.
 
 **Result:** Air-freighting printed caps at 3× cost, or showing up with nothing.
 
@@ -318,6 +318,8 @@ Catches the "we'll figure it out" approach before it becomes your problem.
 - **4-5 points:** Manageable with explicit written agreements
 - **0-3 points:** High risk
 
+> **A perfect score measures answers, not output.** Before committing volume to a new supplier, verify: ask for two recent client references, or run a small paid trial order first. Good answers plus a good trial piece is the real green light.
+
 > **For corporate clients:** If your buyer has sustainability mandates, also ask about material certifications — REACH compliance (EU chemical safety) and OEKO-TEX (textile testing for harmful substances) are the baseline standards. A supplier who can't document either may lose you the client later regardless of operational competence.
 
 ---
@@ -463,7 +465,7 @@ Every rushed order is a risk multiplier. The fee isn't the problem — the lack 
 ### Embroidery
 - **Small order (50-100 pcs):** 5-7 days standard, 3 days rush
 - **Large order (500+ pcs):** 2-3 weeks standard, 1 week rush (if machines available)
-- **Hard limit:** Machine capacity. A 12-head machine can embroider ~500 caps/day. If they're booked, they're booked.
+- **Hard limit:** Machine capacity. A 12-head machine can embroider ~500 caps/day (multi-machine shops scale that up, but their capacity is booked by bigger clients first). If they're booked, they're booked.
 
 ### Screen Print / DTF
 - **Small order:** 3-5 days standard, 2 days rush
@@ -1071,6 +1073,6 @@ Never negotiate on sticker price. Negotiate on delivered cost.
 
 ---
 
-*The Textile Playbook — First Edition · June 2026 (pricing refreshed)*
+*The Textile Playbook — First Edition · May 2026 · pricing refreshed June 2026*
 
 *Questions or corrections? textileplaybook.com/contact.html*

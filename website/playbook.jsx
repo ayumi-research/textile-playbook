@@ -362,6 +362,7 @@ function Rubric({ s }) {
           ))}
         </div>
       )}
+      {s.footnote && <div style={{ marginTop: 8, fontFamily: THEME.mono, fontSize: 10, color: THEME.mute, lineHeight: 1.5 }}>→ {s.footnote}</div>}
     </div>
   );
 }
