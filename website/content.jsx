@@ -260,7 +260,7 @@ const LESSONS = [
         a: {
           label: "Designer wants",
           title: "Full-back photorealistic, DTF on hoodies",
-          stats: [["Cost", "\u20AC18/piece"], ["Presence", "Full back"], ["Feel", "Plastic"], ["Durability", "Poor: cracks ~10 washes, quality: 30-50+"]],
+          stats: [["Cost", "\u20AC12/piece"], ["Presence", "Full back"], ["Feel", "Plastic"], ["Durability", "Poor: cracks ~10 washes, quality: 30-50+"]],
         },
         b: {
           label: "Alternative 1",
@@ -270,7 +270,7 @@ const LESSONS = [
         c: {
           label: "Alternative 2",
           title: "Simplified outline back logo, embroidered",
-          stats: [["Cost", "\u20AC18/piece"], ["Presence", "Full back"], ["Feel", "Premium"], ["Durability", "Lasts years"]],
+          stats: [["Cost", "\u20AC12/piece"], ["Presence", "Full back"], ["Feel", "Premium"], ["Durability", "Lasts years"]],
         },
         footer: "A chest logo isn't a full-back print, so pick by goal: spend less with the chest logo, or keep the back presence for the same money with outline embroidery that actually lasts.",
       },
@@ -384,7 +384,7 @@ const LESSONS = [
             title: "The Hidden Setup",
             sub: "Quote vs. total",
             pitch: "Sticker: \u20AC4.50/piece",
-            actual: "\u20AC4.50 + \u20AC80 digitizing + \u20AC50 color changes + \u20AC60 rush + \u20AC120 shipping + \u20AC40 sample = \u20AC6.25/piece",
+            actual: "On a 200-piece order: \u20AC4.50 + \u20AC80 digitizing + \u20AC50 color changes + \u20AC60 rush + \u20AC120 shipping + \u20AC40 sample = \u20AC6.25/piece",
             rule: "Always ask for \u201Call-in delivered price.\u201D Sticker price is fiction.",
           },
           {
@@ -860,14 +860,14 @@ const LESSONS = [
         lines: [
           ["Hoodies (\u20AC18 wholesale)", "\u20AC1,800", "\u20AC18 \u00D7 100"],
           ["Embroidery 8k stitches", "\u20AC550", "\u20AC5.50 \u00D7 100"],
-          ["Digitizing", "\u20AC60", "One-time"],
-          ["Rush fee (2-week)", "\u20AC305", "1.25\u00D7 on decoration"],
+          ["Digitizing", "\u20AC50", "One-time"],
+          ["Rush fee (2-week)", "\u20AC150", "1.25\u00D7 on the decoration work (\u20AC600 \u00D7 0.25)"],
           ["Shipping (DE national)", "\u20AC85", "3-day freight"],
         ],
-        total: ["Total", "\u20AC2,800", "\u20AC28 / hoodie delivered"],
+        total: ["Total", "\u20AC2,635", "\u2248\u20AC26.35 / hoodie delivered"],
         trap: [
-          ["A", "\u20AC2,400", "excluded digitizing + 2-week standard"],
-          ["B", "\u20AC2,800", "all-inclusive, realistic timeline \u2014 the real answer"],
+          ["A", "\u20AC2,435", "excluded digitizing + quoted standard timeline \u2014 the rush surprise comes later"],
+          ["B", "\u20AC2,635", "all-inclusive, realistic timeline \u2014 the real answer"],
           ["C", "\u20AC3,400", "\u201Cpremium quality\u201D padding"],
         ],
       },

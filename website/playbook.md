@@ -224,7 +224,7 @@ Suppliers won't suggest changes unless you ask. They'll quote your complex desig
 ## Example
 
 **Designer wants:** Full-back photorealistic image, DTF printed on hoodies  
-**Reality:** €18/piece, feels like plastic, can degrade — poor application cracks within 10 washes, quality application lasts 30-50+
+**Reality:** €12/piece, feels like plastic, can degrade — poor application cracks within 10 washes, quality application lasts 30-50+
 
 A chest logo is *not* the same as a full-back print — don't pretend it is. Pick the alternative by your actual goal:
 
@@ -232,7 +232,7 @@ A chest logo is *not* the same as a full-back print — don't pretend it is. Pic
 **Result:** €6/piece, premium feel, lasts years — but the branding moves to the chest
 
 **Alternative 2 — keep the back presence:** Simplified *outline* back logo, embroidered  
-**Result:** ~€18/piece (about the same as the DTF), premium feel, lasts years — similar back presence, far better execution
+**Result:** ~€12/piece (about the same as the DTF), premium feel, lasts years — similar back presence, far better execution
 
 **A chest logo isn't a full-back print. Either spend less with the chest logo, or keep the back presence for the same money with outline embroidery that actually lasts.**
 
@@ -371,7 +371,7 @@ Learn to spot the five cheap traps before you fall in. Save the relationship, no
 
 **Sticker: €4.50/piece**
 
-**Actual:** €4.50 + €80 digitizing + €50 color changes + €60 rush + €120 shipping + €40 sample = €6.25/piece
+**Actual (200-piece order):** €4.50 + €80 digitizing + €50 color changes + €60 rush + €120 shipping + €40 sample = €6.25/piece
 
 **The rule:** Always ask for "all-in delivered price." Sticker price is fiction.
 
@@ -1004,14 +1004,14 @@ Walk into a supplier negotiation knowing what "fair" looks like. Spot the padded
 |-----------|------|-------|
 | Hoodies (€18 wholesale) | €1,800 | €18 × 100 |
 | Embroidery 8k stitches | €550 | €5.50 × 100 |
-| Digitizing | €60 | One-time |
-| Rush fee (2-week) | €305 | 1.25× on decoration |
+| Digitizing | €50 | One-time |
+| Rush fee (2-week) | €150 | 1.25× on the decoration work (€600 × 0.25) |
 | Shipping (DE national) | €85 | 3-day freight |
-| **Total** | **€2,800** | €28/hoodie delivered |
+| **Total** | **€2,635** | ~€26.35/hoodie delivered |
 
 **The comparison trap:**
-- Supplier A: €2,400 (excluded digitizing + used 2-week standard)
-- Supplier B: €2,800 (all-inclusive, realistic timeline)
+- Supplier A: €2,435 (excluded digitizing and quoted standard timeline — the rush surprise comes later)
+- Supplier B: €2,635 (all-inclusive, realistic timeline)
 - Supplier C: €3,400 (added "premium quality" padding)
 
 **The real answer:** Supplier B. Supplier A has hidden costs. Supplier C is fishing.
