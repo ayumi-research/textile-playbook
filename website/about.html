@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<title>About — The Textile Playbook</title>
+<meta name="description" content="Who writes The Textile Playbook: one engineer who learned textile sourcing the expensive way, and a few well-trained machines.">
+<link rel="canonical" href="https://textileplaybook.com/about.html">
+<!-- Open Graph -->
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="The Textile Playbook">
+<meta property="og:title" content="About — The Textile Playbook">
+<meta property="og:description" content="Who writes The Textile Playbook: one engineer who learned textile sourcing the expensive way, and a few well-trained machines.">
+<meta property="og:url" content="https://textileplaybook.com/about.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://textileplaybook.com/about.html",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Zoltán Varga",
+    "url": "https://zltn.xyz",
+    "sameAs": ["https://zltn.xyz", "https://ayumi.town"]
+  }
+}
+</script>
+<link rel="stylesheet" href="/fonts/local-fonts.css">
+<style>
+  :root {
+    --paper: #fafaf7;
+    --ink: #0a0a0a;
+    --ink2: #1c1c1c;
+    --accent: #1a4eff;
+    --sans: 'Space Grotesk', system-ui, sans-serif;
+    --mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); min-height: 100vh; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .topbar {
+    display: grid; grid-template-columns: 180px 1fr 180px;
+    border-bottom: 1px solid var(--ink);
+    font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.1px; text-transform: uppercase;
+    background: var(--paper);
+  }
+  .topbar > div { padding: 12px 20px; display: flex; align-items: center; gap: 8px; }
+  .topbar > div + div { border-left: 1px solid var(--ink); }
+  .topbar .dot { width: 8px; height: 8px; background: var(--accent); border-radius: 50%; display: inline-block; }
+  .topbar .center { justify-content: center; gap: 16px; }
+  .topbar .right { justify-content: flex-end; }
+  .topbar a { color: var(--accent); text-decoration: none; font-weight: 600; }
+
+  .wrap { max-width: 640px; margin: 0 auto; padding: 80px 40px 60px; }
+
+  .title { font-weight: 700; font-size: clamp(36px, 5vw, 56px); line-height: 1; letter-spacing: -2px; margin: 0 0 16px; }
+  .title .period { color: var(--accent); }
+  .lede { font-size: 17px; line-height: 1.5; color: var(--ink2); margin: 0 0 30px; }
+  p { font-size: 15px; line-height: 1.6; color: var(--ink2); }
+
+  .label {
+    font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.1px; text-transform: uppercase;
+    color: var(--accent); margin: 36px 0 10px;
+  }
+  .elsewhere { border-top: 1px solid #d4d4d0; margin-top: 36px; padding-top: 6px; }
+  .elsewhere .row { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #e6e6e2; align-items: baseline; }
+  .elsewhere .row a { font-family: var(--mono); font-size: 13px; font-weight: 600; white-space: nowrap; }
+  .elsewhere .row span { font-size: 14px; color: var(--ink2); }
+
+  .nav-links { border-top: 1px solid #d4d4d0; margin-top: 36px; padding-top: 20px; }
+  .nav-links a { display: block; padding: 8px 0; font-size: 14px; }
+  .nav-links a:hover { color: var(--accent); }
+
+  .footer {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    font-family: var(--mono); font-size: 10px; letter-spacing: 0.15px; text-transform: uppercase;
+    border-top: 1px solid var(--ink);
+  }
+  .footer > div { padding: 16px 20px; border-right: 1px solid var(--ink); }
+  .footer > div:last-child { border-right: none; text-align: right; }
+  .footer a { color: inherit; text-decoration: none; }
+  .footer a:hover { color: var(--accent); }
+
+  @media (max-width: 600px) {
+    .wrap { padding: 40px 22px; }
+    .topbar { grid-template-columns: 1fr; }
+    .topbar > div + div { border-left: none; border-top: 1px solid var(--ink); }
+    .footer { grid-template-columns: 1fr; }
+    .footer > div { border-right: none; border-bottom: 1px solid var(--ink); }
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div><span class="dot"></span> textileplaybook.com</div>
+  <div class="center">
+    <a href="/"><span class="dot"></span> Home</a>
+    <a href="/lessons/"><span class="dot"></span> Lessons</a>
+    <a href="/agents.html"><span class="dot"></span> For AI Agents</a>
+  </div>
+  <div class="right">
+    <a href="/contact.html">Contact</a>
+  </div>
+</div>
+
+<div class="wrap">
+  <h1 class="title">About<span class="period">.</span></h1>
+  <p class="lede">The Textile Playbook is written by one person, with help from a few well-trained machines.</p>
+
+  <p>I&rsquo;m Zolt&aacute;n &mdash; an engineer by training, based in Germany. I spent years running innovation inside a large corporation before leaving to build my own things. Along the way I co-authored published research on why startups fail, and paid for more branded apparel than I care to admit.</p>
+
+  <p>This playbook exists because agencies kept paying invoices they didn&rsquo;t have to. The knowledge wasn&rsquo;t secret &mdash; it just wasn&rsquo;t written down in one place. Now it is, and it stays free.</p>
+
+  <p>If a lesson saved you money, the best thanks is to <a href="/contact.html">tell me about it</a> &mdash; real numbers from real orders are what keep the benchmarks honest.</p>
+
+  <div class="label">Elsewhere</div>
+  <div class="elsewhere">
+    <div class="row">
+      <a href="https://zltn.xyz" target="_blank" rel="noopener">zltn.xyz ↗</a>
+      <span>personal site — systems, energy, tokens, how things work.</span>
+    </div>
+    <div class="row">
+      <a href="https://ayumi.town" target="_blank" rel="noopener">ayumi.town ↗</a>
+      <span>the studio — agents with real jobs, including the ones that help maintain this site.</span>
+    </div>
+  </div>
+
+  <div class="nav-links">
+    <a href="/">← Back to homepage</a>
+    <a href="/lessons/">Browse the lessons</a>
+    <a href="/contact.html">Contact</a>
+  </div>
+</div>
+
+<div class="footer">
+  <div>textileplaybook.com</div>
+  <div><a href="/impressum.html">Imprint</a></div>
+  <div><a href="/privacy-policy.html">Privacy</a></div>
+  <div><a href="/terms.html">Terms</a></div>
+</div>
+
+</body>
+</html>

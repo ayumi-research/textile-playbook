@@ -28,7 +28,7 @@ const LESSONS_DIR = path.join(SITE, 'lessons');
 const CONTENT_JSX = path.join(SITE, 'content.jsx');
 
 const ORIGIN = 'https://textileplaybook.com';
-const TODAY = '2026-07-03';        // sitemap <lastmod> / dateModified
+const TODAY = '2026-07-07';        // sitemap <lastmod> / dateModified
 const PUBLISHED = '2026-05-01';    // Article datePublished (book date: May 2026)
 
 // ── Load the data model out of content.jsx ───────────────────────────────────
@@ -748,6 +748,7 @@ function sitemap(lessons) {
     ...lessons.map((L) => ({ loc: `${ORIGIN}/lessons/${L.n}.html`, pri: '0.8' })),
     { loc: `${ORIGIN}/playbook.html`, pri: '0.6' },
     { loc: `${ORIGIN}/agents.html`, pri: '0.5' },
+    { loc: `${ORIGIN}/about.html`, pri: '0.4' },
   ];
   const body = urls.map((u) =>
     `  <url>\n    <loc>${u.loc}</loc>\n    <lastmod>${TODAY}</lastmod>\n    <priority>${u.pri}</priority>\n  </url>`).join('\n');
