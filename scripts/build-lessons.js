@@ -589,8 +589,11 @@ function pageHead({ title, description, canonical, jsonld }) {
 <meta property="og:description" content="${escAttr(description)}">
 <meta property="og:url" content="${escAttr(canonical)}">
 <meta property="og:site_name" content="The Textile Playbook">
-<meta property="og:image" content="${ORIGIN}/favicon.svg">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="${ORIGIN}/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="${ORIGIN}/og-image.jpg">
 <meta name="twitter:title" content="${escAttr(title)}">
 <meta name="twitter:description" content="${escAttr(description)}">
 <link rel="stylesheet" href="/fonts/local-fonts.css">
