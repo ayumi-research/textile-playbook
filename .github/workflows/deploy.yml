@@ -41,9 +41,10 @@ jobs:
 
       # Trailing slash copies the *contents* of website/ into VPS_TARGET rather
       # than nesting a website/ subdirectory.
-      # NOTE: --delete is intentionally omitted so VPS-only files (e.g.
-      # contact.html, which is linked but not in the repo) are preserved. Once the
-      # repo fully mirrors the VPS, add `--delete` to prune stale files.
+      # NOTE: --delete is intentionally omitted so VPS-only files are preserved
+      # (contact.html is tracked here now, but the VPS may still hold other
+      # files the repo doesn't mirror). Once the repo fully mirrors the VPS,
+      # add `--delete` to prune stale files.
       - name: Deploy with rsync
         run: |
           rsync -avz \
