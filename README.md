@@ -52,6 +52,17 @@ textile-playbook/
 └── README.md              # This file
 ```
 
+## Build locally
+
+From the repository root, use Node.js 20 (the version used by the deploy workflow):
+
+```bash
+node scripts/build-lessons.js
+```
+
+This regenerates `website/lessons/` and `website/sitemap.xml` from `website/content.jsx`
+and refreshes `website/llms-full.txt` from `website/playbook.md`.
+
 ## License
 
 Content: **CC BY-SA 4.0** | Code: **MIT**
